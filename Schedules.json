@@ -1,0 +1,36 @@
+[
+  {
+    "mapName": "MapDragon",
+    "start": "2025/09/21 21:00",
+    "stop": "2025/09/21 23:03",
+    "Announce": "Yes",
+    "EventDescription": "Dragon",
+    "sounds": [
+      { "id": 152715897, "offset": -14, "volume": 7 }
+    ],
+    "announcements": [
+      { "timeBefore": 15, "message": "[Dragon] Event begins in 15 minutes!" },
+      { "timeBefore": 30, "message": "[Dragon] Event begins in 30 minutes!" },
+      { "timeBefore": 60, "message": "[Dragon] Event begins in 1 hour!" },
+      { "timeBefore": 120, "message": "[Dragon] Event begins in 2 hours!" },
+      { "timeBefore": 180, "message": "[Dragon] Event begins in 3 hours!" }
+    ]
+  },
+  {
+    "mapName": "Default",
+    "start": "2025/09/21 14:38",
+    "stop": "2025/09/21 14:40",
+    "EventDescription": "Street Dance",
+    "Announce": "Yes",
+    "sounds": [
+      { "id": 152715897, "offset": -14, "volume": 7 }
+    ],
+    "announcements": [
+      { "timeBefore": 15, "message": "[Friday Night Street Dance] Event begins in 15 minutes!" },
+      { "timeBefore": 30, "message": "[Friday Night Street Dance] Event begins in 30 minutes!" },
+      { "timeBefore": 60, "message": "[Friday Night Street Dance] Event begins in 1 hour!" },
+      { "timeBefore": 120, "message": "[Friday Night Street Dance] Event begins in 2 hours!" },
+      { "timeBefore": 180, "message": "[Friday Night Street Dance] Event begins in 3 hours!" }
+    ]
+  }
+]
